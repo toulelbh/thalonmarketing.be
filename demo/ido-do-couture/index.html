@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>IDO Wear &amp; DO Evening Couture · Costumes homme &amp; robes de soirée · Laeken, Bruxelles</title>
+<meta name="description" content="Costumes homme sur mesure (IDO Wear Couture) et robes de soirée (DO Evening Couture) sous un même toit, Rue Marie-Christine 43, 1020 Laeken. Essayage sur rendez-vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121212; --ink2:#1c1b1a; --char:#262422;
+  --cream:#f6f0e8; --sand:#ece2d4; --stone:#d9ccb9;
+  --gold:#b08d57; --gold2:#cfae78; --goldDeep:#8a6a3a;
+  --text:#2a2622; --muted:#6f665c; --line:rgba(176,141,87,.35);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:2px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--text);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{font-family:var(--sans);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:.01em}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.lead{font-size:1.06rem;color:var(--muted);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.6em;font-family:var(--sans);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;text-decoration:none;border:1px solid var(--gold);border-radius:var(--r);cursor:pointer;transition:.25s;background:transparent;color:inherit}
+.btn.solid{background:var(--gold);color:#fff}
+.btn.solid:hover{background:var(--goldDeep);border-color:var(--goldDeep)}
+.btn:hover{background:rgba(176,141,87,.12)}
+.rule{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;width:46px;background:currentColor;opacity:.7}
+.star{width:9px;height:9px;transform:rotate(45deg);background:currentColor;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+
+/* top bar + header */
+.topbar{background:var(--ink);color:#d8cdbd;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.6em 1em}
+.topbar b{color:var(--gold2);font-weight:500}
+header{position:sticky;top:0;z-index:50;background:rgba(18,18,18,.94);backdrop-filter:blur(8px);color:#efe6d8;border-bottom:1px solid rgba(176,141,87,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.brands{display:flex;align-items:center;gap:16px;text-decoration:none}
+.brands img{height:38px;width:auto}
+.brands .x{font-family:var(--serif);color:var(--gold);font-size:1.1rem}
+.do-mark{height:40px;width:auto}
+.menu{display:flex;gap:28px;list-style:none;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase}
+.menu a{text-decoration:none;opacity:.86}
+.menu a:hover{opacity:1;color:var(--gold2)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.lang{display:flex;border:1px solid rgba(207,174,120,.5);border-radius:var(--r);overflow:hidden}
+.lang button{background:none;border:0;color:#cdbfa9;font:500 .72rem var(--sans);letter-spacing:.14em;padding:.55em .8em;cursor:pointer}
+.lang button.on{background:var(--gold);color:#fff}
+.nav .btn{color:#fff;padding:.75em 1.2em}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* hero */
+.hero{background:radial-gradient(120% 90% at 50% 0%,#2b2825 0%,#151413 55%,#0f0e0d 100%);color:#f1e9dc;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:28px;align-items:end;padding:56px 0 0}
+.hero-copy{text-align:center;padding-bottom:64px;align-self:center}
+.hero-copy h1{font-size:clamp(2.5rem,5vw,4.3rem);margin:18px 0 18px}
+.hero-copy h1 em{color:var(--gold2);font-style:italic}
+.hero-copy p{color:#c9bca8;max-width:40ch;margin:0 auto 30px}
+.hero-ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero-ctas .btn{color:#f1e9dc}
+.hero-fig{position:relative;height:min(78vh,640px)}
+.hero-fig img{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:220px 220px 0 0;border:1px solid rgba(207,174,120,.35)}
+.hero-fig figcaption{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);background:rgba(15,14,13,.78);border:1px solid rgba(207,174,120,.4);padding:.5em 1.1em;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;white-space:nowrap}
+.hero-strip{border-top:1px solid rgba(176,141,87,.25);display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+.hero-strip div{padding:18px 10px;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:#cdbfa9;border-right:1px solid rgba(176,141,87,.18)}
+.hero-strip div:last-child{border-right:0}
+.hero-strip b{display:block;font-family:var(--serif);font-size:1.35rem;letter-spacing:.02em;text-transform:none;color:var(--gold2);font-weight:500}
+
+/* sections */
+section{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.sec-head .eyebrow{display:block;margin-bottom:14px}
+
+/* IDO (men) */
+.men{background:var(--ink2);color:#eee5d7}
+.men .lead{color:#b9ac98}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(176,141,87,.25);border:1px solid rgba(176,141,87,.25);margin-bottom:56px}
+.pillar{background:var(--ink2);padding:30px 28px}
+.pillar svg{width:30px;height:30px;stroke:var(--gold2);fill:none;stroke-width:1.2;margin-bottom:14px}
+.pillar h3{font-size:1.5rem;margin-bottom:6px;color:#f4ecdf}
+.pillar p{font-size:.92rem;color:#a99c88}
+.men-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.look{position:relative;overflow:hidden;aspect-ratio:4/5;background:#000}
+.look img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.look:hover img{transform:scale(1.04)}
+.look>span{position:absolute;left:0;right:0;bottom:0;padding:44px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82));font-family:var(--serif);font-size:1.22rem}
+.look>span small{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+.look.wide{grid-column:span 2;aspect-ratio:auto}
+.men-cta{margin-top:44px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(176,141,87,.25);padding-top:30px}
+.men-cta p{font-family:var(--serif);font-size:1.5rem;color:#f4ecdf}
+.men-cta .btn{color:#fff}
+
+/* DO (women) */
+.women{background:linear-gradient(180deg,var(--cream),var(--sand))}
+.from{font-family:var(--serif);font-size:1.25rem;color:var(--goldDeep)}
+.from b{font-size:2.2rem;font-weight:500}
+.dress-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.dress{background:#fff;border:1px solid rgba(176,141,87,.22);display:flex;flex-direction:column;transition:box-shadow .3s,transform .3s}
+.dress:hover{box-shadow:0 18px 40px -22px rgba(80,55,20,.45);transform:translateY(-3px)}
+.dress .ph{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--sand)}
+.dress .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.dress .ph img.alt{opacity:0}
+.dress:hover .ph img.alt{opacity:1}
+.dress .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.dress h3{font-size:1.45rem}
+.dress .meta{font-size:.78rem;color:var(--muted)}
+.dress .price{font-family:var(--serif);font-size:1.35rem;color:var(--goldDeep);margin-top:auto}
+.sizes{display:flex;gap:5px;flex-wrap:wrap}
+.sizes i{font-style:normal;font-size:.7rem;border:1px solid var(--stone);padding:2px 7px;color:var(--muted)}
+.dress .acts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.dress .acts a{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:.85em .3em;text-decoration:none;border:1px solid var(--gold);font-weight:500}
+.dress .acts a.solid{background:var(--ink);border-color:var(--ink);color:#fff}
+.women .pillars{background:var(--line);border-color:var(--line);margin:60px 0 0}
+.women .pillar{background:var(--cream)}
+.women .pillar h3{color:var(--text)}
+.women .pillar p{color:var(--muted)}
+.women .pillar svg{stroke:var(--gold)}
+.ship{margin-top:22px;font-size:.85rem;color:var(--muted);text-align:center}
+
+/* duo */
+.duo{background:var(--ink);color:#efe6d8;padding:0}
+.duo-grid{display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.duo-img{position:relative;overflow:hidden}
+.duo-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.duo-img.split{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(480px,1fr);gap:2px}
+.duo-img.split img{position:static;height:100%;min-height:100%}
+.duo-copy{padding:90px 7vw;max-width:720px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.duo-copy h2 em{color:var(--gold2)}
+.duo-copy p{color:#bfb29e;max-width:46ch}
+.occasions{display:flex;flex-wrap:wrap;gap:8px}
+.occasions span{border:1px solid rgba(207,174,120,.45);padding:.45em 1em;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#d9ccb6}
+.duo-copy .btn{align-self:flex-start;color:#fff}
+
+/* showroom */
+.showroom{background:var(--cream)}
+.sr-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.sr-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sr-photos img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.sr-photos img:nth-child(2){margin-top:60px}
+.sr-copy p{margin-top:16px}
+.couple{margin-top:30px;background:#fff;border:1px solid var(--line);padding:24px 26px;display:grid;gap:12px}
+.couple p{color:var(--text);font-size:1rem}
+.couple b{font-weight:500;color:var(--goldDeep)}
+.couple .btn{justify-self:start}
+.sr-copy .quote{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--goldDeep);margin-top:26px;border-left:2px solid var(--gold);padding-left:18px}
+
+/* booking */
+.book{background:var(--sand)}
+.book-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:start}
+.steps{list-style:none;margin-top:30px;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.steps b{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:1.3rem;color:var(--goldDeep);font-weight:500}
+.steps h4{font-family:var(--serif);font-size:1.3rem;font-weight:500}
+.steps p{font-size:.92rem;color:var(--muted)}
+form.card{background:#fff;padding:36px;border:1px solid var(--line);display:grid;gap:18px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--stone)}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0}
+.seg input+span{display:block;text-align:center;padding:.9em .4em;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;border-right:1px solid var(--stone);transition:.2s}
+.seg label:last-child input+span{border-right:0}
+.seg input:checked+span{background:var(--ink);color:#fff}
+.seg input:focus-visible+span{outline:2px solid var(--gold);outline-offset:-3px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:grid;gap:6px}
+.field label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.field input,.field select,.field textarea{font:400 1rem var(--sans);padding:.8em .9em;border:1px solid var(--stone);background:#fdfbf8;border-radius:var(--r);color:var(--text);width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(176,141,87,.18)}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slots button{border:1px solid var(--stone);background:#fdfbf8;padding:.55em .9em;font:400 .88rem var(--sans);cursor:pointer;border-radius:var(--r)}
+.slots button.on{background:var(--gold);border-color:var(--gold);color:#fff}
+.form-note{font-size:.78rem;color:var(--muted)}
+.form-ok{display:none;background:#f3ece0;border:1px solid var(--gold);padding:14px;font-size:.9rem}
+.form-ok.show{display:block}
+.form-err{color:#9b2c2c;font-size:.82rem;display:none}
+.form-err.show{display:block}
+
+/* visit */
+.visit{background:var(--ink2);color:#e9e0d1;padding:0}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.visit-copy{padding:90px 6vw}
+.visit-copy h2{margin:12px 0 26px;font-size:clamp(1.9rem,3.2vw,2.7rem)}
+.contact-list{display:grid;gap:22px}
+.contact-list h4{font-family:var(--serif);font-size:1.4rem;font-weight:500;color:#f4ecdf}
+.contact-list a,.contact-list p{display:block;overflow-wrap:anywhere;color:#bfb29e;text-decoration:none;font-size:.95rem}
+.contact-list a:hover{color:var(--gold2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:26px;border-top:1px solid rgba(176,141,87,.25);padding-top:22px}
+.hours{font-size:.9rem;color:#bfb29e;border:1px dashed rgba(207,174,120,.45);padding:12px 14px}
+.map{min-height:520px;position:relative;background:linear-gradient(135deg,#2a2724,#1a1917)}
+.map .pin{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#cdbfa9;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+.map .pin b{display:block;font-family:var(--serif);font-size:1.6rem;letter-spacing:0;text-transform:none;color:var(--gold2);font-weight:500}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.85) contrast(1.05)}
+
+footer{background:#0d0c0b;color:#8f8473;font-size:.8rem;padding:34px 0}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot a{color:#bfb29e;text-decoration:none;margin-left:18px}
+.socials{display:flex;gap:10px}
+.socials a{margin:0;width:38px;height:38px;border:1px solid rgba(176,141,87,.4);display:grid;place-items:center;border-radius:50%}
+.socials svg{width:16px;height:16px;fill:#cfae78}
+
+/* mobile sticky */
+.mbar{display:none}
+
+/* lang visibility */
+[data-nl]{display:none!important}
+html[lang=nl] [data-fr]{display:none!important}
+html[lang=nl] [data-nl]{display:revert!important}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1080px){
+  .dress-grid{grid-template-columns:repeat(3,1fr)}
+  .menu{display:none}
+  .burger{display:block}
+  .menu.open{display:flex;position:absolute;top:74px;left:0;right:0;flex-direction:column;gap:0;background:#141312;border-bottom:1px solid var(--line)}
+  .menu.open a{display:block;padding:16px 4vw;border-top:1px solid rgba(176,141,87,.15)}
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr 1fr;gap:12px;padding-top:30px}
+  .hero-copy{grid-column:1/-1;grid-row:1;padding-bottom:20px}
+  .hero-fig{height:58vh}
+  .hero-fig img{border-radius:160px 160px 0 0}
+  .hero-strip{grid-template-columns:1fr 1fr}
+  .hero-strip div:nth-child(2){border-right:0}
+  .hero-strip div{border-bottom:1px solid rgba(176,141,87,.18)}
+  .pillars{grid-template-columns:1fr}
+  .men-grid{grid-template-columns:1fr 1fr}
+  .look.wide{grid-column:span 2;aspect-ratio:4/3}
+  .dress-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .duo-grid,.sr-grid,.book-grid,.visit-grid{grid-template-columns:1fr}
+  .duo-img{min-height:480px}
+  .duo-copy{padding:60px 6vw}
+  section{padding:76px 0}
+  .map{min-height:360px}
+  .nav .btn{display:none}
+  .row2,.two{grid-template-columns:1fr}
+  .visit-copy{padding:64px 6vw}
+  form.card{padding:24px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);border-top:1px solid var(--gold)}
+  .mbar a{color:#fff;text-align:center;padding:15px 6px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+  .mbar a+a{background:var(--gold)}
+  footer{padding-bottom:90px}
+  .brands img{height:30px}.do-mark{height:32px}
+}
+@media (max-width:480px){
+  .brands .x,.brands .do-mark{display:none}
+  .seg input+span{font-size:.64rem;letter-spacing:.08em}
+  .dress .acts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3c995"/><stop offset=".5" stop-color="#b08d57"/><stop offset="1" stop-color="#d7bb86"/>
+    </linearGradient>
+    <symbol id="do" viewBox="0 0 120 100">
+      <text x="10" y="80" font-family="Cormorant Garamond, Georgia, serif" font-size="86" font-weight="500" fill="none" stroke="url(#g)" stroke-width="1.6">D</text>
+      <text x="46" y="88" font-family="Cormorant Garamond, Georgia, serif" font-size="80" font-weight="400" fill="none" stroke="url(#g)" stroke-width="1.6">O</text>
+      <path d="M6 76 C 34 52, 60 92, 112 66" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="topbar"><span data-fr>Nouveau showroom à Laeken · <b>Rue Marie-Christine 43</b> · Essayage sur rendez-vous</span><span data-nl>Nieuwe showroom in Laken · <b>Marie-Christinestraat 43</b> · Passen op afspraak</span></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brands" href="#top" aria-label="IDO Wear & DO Evening Couture">
+      <img src="img/ido-logo-white.png" alt="IDO Wear Couture">
+      <span class="x">&amp;</span>
+      <svg class="do-mark" viewBox="0 0 120 100" role="img" aria-label="DO Evening Couture"><use href="#do"/></svg>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#homme"><span data-fr>Homme</span><span data-nl>Heren</span></a></li>
+      <li><a href="#femme"><span data-fr>Femme</span><span data-nl>Dames</span></a></li>
+      <li><a href="#duo"><span data-fr>À deux</span><span data-nl>Samen</span></a></li>
+      <li><a href="#showroom">Showroom</a></li>
+      <li><a href="#visite"><span data-fr>Contact</span><span data-nl>Contact</span></a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Langue / Taal">
+        <button type="button" data-set="fr" class="on">FR</button><button type="button" data-set="nl">NL</button>
+      </div>
+      <a class="btn solid" href="#rdv"><span data-fr>Rendez-vous</span><span data-nl>Afspraak</span></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <figure class="hero-fig reveal">
+      <img src="img/ig-ido-01.jpg" alt="Costume trois pièces marron, IDO Wear Couture">
+      <figcaption>IDO · <span data-fr>Homme</span><span data-nl>Heren</span></figcaption>
+    </figure>
+    <div class="hero-copy">
+      <div class="rule"><i class="star"></i></div>
+      <h1><span data-fr>Deux univers,<br>une même passion<br>pour <em>l’élégance</em></span><span data-nl>Twee werelden,<br>één passie<br>voor <em>elegantie</em></span></h1>
+      <p><span data-fr>Costumes homme et robes de soirée sous un même toit, à Laeken. Venez seul, ou venez à deux.</span><span data-nl>Herenkostuums en avondjurken onder één dak, in Laken. Kom alleen, of kom met z’n tweeën.</span></p>
+      <div class="hero-ctas">
+        <a class="btn solid" href="#rdv"><span data-fr>Réserver un essayage</span><span data-nl>Passessie boeken</span></a>
+        <a class="btn" href="#femme"><span data-fr>Voir les robes</span><span data-nl>Bekijk de jurken</span></a>
+      </div>
+    </div>
+    <figure class="hero-fig reveal">
+      <img src="img/azura-1.jpg" alt="Robe AZURA bleu marine, DO Evening Couture" style="object-position:center 30%">
+      <figcaption>DO · <span data-fr>Femme</span><span data-nl>Dames</span></figcaption>
+    </figure>
+  </div>
+  <div class="wrap hero-strip">
+    <div><b><span data-fr>Sur mesure</span><span data-nl>Op maat</span></b><span data-fr>Costumes homme</span><span data-nl>Herenkostuums</span></div>
+    <div><b><span data-fr>Dès 150 €</span><span data-nl>Vanaf € 150</span></b><span data-fr>Robes de soirée</span><span data-nl>Avondjurken</span></div>
+    <div><b><span data-fr>Showroom privé</span><span data-nl>Privéshowroom</span></b><span data-fr>Sur rendez-vous</span><span data-nl>Op afspraak</span></div>
+    <div><b><span data-fr>Livraison</span><span data-nl>Levering</span></b><span data-fr>Partout dans le monde</span><span data-nl>Wereldwijd</span></div>
+  </div>
+</section>
+
+<!-- IDO -->
+<section class="men" id="homme">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">IDO Wear &amp; Couture</span>
+        <h2><span data-fr>Le style d’un gentleman.</span><span data-nl>De stijl van een gentleman.</span></h2>
+      </div>
+      <p class="lead"><span data-fr>L’élégance dans chaque détail : costumes deux et trois pièces, croisés, smokings et chemises, ajustés pour vous en boutique.</span><span data-nl>Elegantie tot in elk detail: twee- en driedelige kostuums, double-breasted, smokings en hemden, in de winkel op jouw maat afgewerkt.</span></p>
+    </div>
+
+    <div class="pillars reveal">
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M4 26 26 4M8 30l-6-6M22 2l8 8M12 18l2 2M16 14l2 2M20 10l2 2"/></svg><h3><span data-fr>Sur mesure</span><span data-nl>Op maat</span></h3><p><span data-fr>Des coupes parfaites pour chaque occasion.</span><span data-nl>De perfecte snit voor elke gelegenheid.</span></p></div>
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M4 8h24v16H4zM4 14h24M10 8v16"/></svg><h3><span data-fr>Tissus premium</span><span data-nl>Premium stoffen</span></h3><p><span data-fr>Qualité supérieure, confort et durabilité.</span><span data-nl>Topkwaliteit, comfort en duurzaamheid.</span></p></div>
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M16 4a4 4 0 0 1 4 4c0 2-4 3-4 6M16 14 3 24h26z"/></svg><h3><span data-fr>Style &amp; conseils</span><span data-nl>Stijl &amp; advies</span></h3><p><span data-fr>Un accompagnement personnalisé, de la veste aux chaussures.</span><span data-nl>Persoonlijk advies, van vest tot schoenen.</span></p></div>
+    </div>
+
+    <div class="men-grid">
+      <figure class="look reveal"><img src="img/ig-ido-06.jpg" alt="Costume croisé beige" loading="lazy"><span><small><span data-fr>Croisé</span><span data-nl>Double-breasted</span></small><span data-fr>Beige sable</span><span data-nl>Zandbeige</span></span></figure>
+      <figure class="look reveal"><img src="img/ig-ido-07.jpg" alt="Costume croisé vert sauge" loading="lazy"><span><small><span data-fr>Croisé</span><span data-nl>Double-breasted</span></small><span data-fr>Vert sauge</span><span data-nl>Saliegroen</span></span></figure>
+      <figure class="look reveal"><img src="img/ig-ido-09.jpg" alt="Ajustement d’un costume en boutique" loading="lazy"><span><small><span data-fr>En boutique</span><span data-nl>In de winkel</span></small><span data-fr>L’ajustement</span><span data-nl>De pasbeurt</span></span></figure>
+      <figure class="look reveal"><img src="img/ig-ido-08.jpg" alt="Veste croisée beige, détail" loading="lazy"><span><small><span data-fr>Détail</span><span data-nl>Detail</span></small><span data-fr>Boutons dorés</span><span data-nl>Gouden knopen</span></span></figure>
+      <figure class="look reveal"><img src="img/ig-ido-10.jpg" alt="Collection de costumes en boutique, tapis IDO" loading="lazy"><span><small>Laeken</small><span data-fr>La collection</span><span data-nl>De collectie</span></span></figure>
+      <figure class="look reveal"><img src="img/shirt-1.jpg" alt="Chemise blanche Frank Siverro" loading="lazy" style="object-position:center"><span><small><span data-fr>Chemise · 29 €</span><span data-nl>Hemd · € 29</span></small><span data-fr>Blanche, coupe classique</span><span data-nl>Wit, klassieke snit</span></span></figure>
+    </div>
+
+    <div class="men-cta reveal">
+      <p><span data-fr>Mariage, gala, entretien ? On trouve votre costume ensemble.</span><span data-nl>Trouw, gala, sollicitatie? Samen vinden we jouw kostuum.</span></p>
+      <a class="btn solid" href="#rdv" data-pick="homme"><span data-fr>Essayage homme</span><span data-nl>Pasbeurt heren</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- DO -->
+<section class="women" id="femme">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">DO Evening Couture</span>
+        <h2><span data-fr>Élégance pour<br>chaque occasion.</span><span data-nl>Elegantie voor<br>elke gelegenheid.</span></h2>
+      </div>
+      <div>
+        <p class="from"><span data-fr>Robes de soirée dès</span><span data-nl>Avondjurken vanaf</span> <b>150 €</b></p>
+        <p class="lead"><span data-fr>Mariages, fiançailles, cérémonies et soirées. Pièces uniques, essayage au showroom ou commande en ligne.</span><span data-nl>Trouwfeesten, verlovingen, ceremonies en galas. Unieke stukken: pas ze in de showroom of bestel online.</span></p>
+      </div>
+    </div>
+
+    <div class="dress-grid">
+      <article class="dress reveal">
+        <div class="ph"><img src="img/azura-1.jpg" alt="Robe AZURA" loading="lazy"><img class="alt" src="img/azura-2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Azura</h3><p class="meta"><span data-fr>Bleu marine · épaules dénudées, corset scintillant</span><span data-nl>Marineblauw · blote schouders, glinsterend korset</span></p><div class="sizes"><i>38</i><i>40</i><i>42</i></div><p class="price">200 €</p>
+        <div class="acts"><a href="#rdv" data-pick="femme" data-dress="Azura"><span data-fr>Essayer</span><span data-nl>Passen</span></a><a class="solid" href="https://idowearcouturedoeveningcouture.myshopify.com/" target="_blank" rel="noopener"><span data-fr>Commander</span><span data-nl>Bestellen</span></a></div></div>
+      </article>
+      <article class="dress reveal">
+        <div class="ph"><img src="img/sienna-1.jpg" alt="Robe SIENNA" loading="lazy"><img class="alt" src="img/sienna-2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Sienna</h3><p class="meta"><span data-fr>Marron chocolat · perles, étole assortie</span><span data-nl>Chocoladebruin · parels, bijpassende stola</span></p><div class="sizes"><i>38</i><i>40</i><i>42</i></div><p class="price">220 €</p>
+        <div class="acts"><a href="#rdv" data-pick="femme" data-dress="Sienna"><span data-fr>Essayer</span><span data-nl>Passen</span></a><a class="solid" href="https://idowearcouturedoeveningcouture.myshopify.com/" target="_blank" rel="noopener"><span data-fr>Commander</span><span data-nl>Bestellen</span></a></div></div>
+      </article>
+      <article class="dress reveal">
+        <div class="ph"><img src="img/soraya-1.jpg" alt="Robe SORAYA" loading="lazy"><img class="alt" src="img/soraya-2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Soraya</h3><p class="meta"><span data-fr>Marron ou beige · drapé asymétrique</span><span data-nl>Bruin of beige · asymmetrische drapering</span></p><div class="sizes"><i>38</i><i>40</i><i>42</i></div><p class="price">200 €</p>
+        <div class="acts"><a href="#rdv" data-pick="femme" data-dress="Soraya"><span data-fr>Essayer</span><span data-nl>Passen</span></a><a class="solid" href="https://idowearcouturedoeveningcouture.myshopify.com/" target="_blank" rel="noopener"><span data-fr>Commander</span><span data-nl>Bestellen</span></a></div></div>
+      </article>
+      <article class="dress reveal">
+        <div class="ph"><img src="img/estelle-1.jpg" alt="Robe ESTELLE" loading="lazy"><img class="alt" src="img/estelle-2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Estelle</h3><p class="meta"><span data-fr>Ivoire brodé · cape perlée</span><span data-nl>Geborduurd ivoor · parelcape</span></p><div class="sizes"><i>38</i><i>40</i><i>42</i></div><p class="price">250 €</p>
+        <div class="acts"><a href="#rdv" data-pick="femme" data-dress="Estelle"><span data-fr>Essayer</span><span data-nl>Passen</span></a><a class="solid" href="https://idowearcouturedoeveningcouture.myshopify.com/" target="_blank" rel="noopener"><span data-fr>Commander</span><span data-nl>Bestellen</span></a></div></div>
+      </article>
+      <article class="dress reveal">
+        <div class="ph"><img src="img/nora-1.jpg" alt="Robe NORA" loading="lazy"><img class="alt" src="img/nora-2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><h3>Nora</h3><p class="meta"><span data-fr>Noir · bustier perlé, étole</span><span data-nl>Zwart · bustier met pareltjes, stola</span></p><div class="sizes"><i>34</i><i>36</i><i>38</i><i>40</i><i>42</i></div><p class="price">160 €</p>
+        <div class="acts"><a href="#rdv" data-pick="femme" data-dress="Nora"><span data-fr>Essayer</span><span data-nl>Passen</span></a><a class="solid" href="https://idowearcouturedoeveningcouture.myshopify.com/" target="_blank" rel="noopener"><span data-fr>Commander</span><span data-nl>Bestellen</span></a></div></div>
+      </article>
+    </div>
+
+    <div class="pillars reveal">
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M16 3v6M12 9h8l-2 6h-4zM10 29c0-8 2-14 6-14s6 6 6 14z"/></svg><h3><span data-fr>Sélection exclusive</span><span data-nl>Exclusieve selectie</span></h3><p><span data-fr>Des pièces uniques pour chaque occasion.</span><span data-nl>Unieke stukken voor elke gelegenheid.</span></p></div>
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M4 12 10 4h12l6 8-12 16zM4 12h24M12 4l4 24M20 4l-4 24"/></svg><h3><span data-fr>Qualité premium</span><span data-nl>Premium kwaliteit</span></h3><p><span data-fr>Des matières nobles et des finitions impeccables.</span><span data-nl>Edele stoffen en een onberispelijke afwerking.</span></p></div>
+      <div class="pillar"><svg viewBox="0 0 32 32"><path d="M16 29s9-9 9-16a9 9 0 0 0-18 0c0 7 9 16 9 16z"/><circle cx="16" cy="13" r="3"/></svg><h3><span data-fr>Showroom privé</span><span data-nl>Privéshowroom</span></h3><p><span data-fr>Sur rendez-vous, pour une expérience personnalisée.</span><span data-nl>Op afspraak, voor een persoonlijke ervaring.</span></p></div>
+    </div>
+    <p class="ship"><span data-fr>✦ Livraison partout dans le monde · Essayage au showroom de Laeken</span><span data-nl>✦ Wereldwijde levering · Passen in de showroom in Laken</span></p>
+  </div>
+</section>
+
+<!-- DUO -->
+<section class="duo" id="duo">
+  <div class="duo-grid">
+    <div class="duo-img split"><img src="img/ig-ido-07.jpg" alt="Costume croisé vert sauge, IDO" loading="lazy"><img src="img/soraya-2.jpg" alt="Robe SORAYA, DO" loading="lazy"></div>
+    <div class="duo-copy reveal">
+      <span class="eyebrow"><span data-fr>Un showroom, deux collections</span><span data-nl>Eén showroom, twee collecties</span></span>
+      <h2><span data-fr>Habillez-vous <em>à deux</em>.</span><span data-nl>Kleed je <em>samen</em>.</span></h2>
+      <p><span data-fr>Lui choisit son costume, elle choisit sa robe, au même endroit et au même moment. On accorde les couleurs, la cravate à la robe, le tissu à l’occasion.</span><span data-nl>Hij kiest zijn kostuum, zij haar jurk, op dezelfde plek en op hetzelfde moment. Wij stemmen de kleuren af: de das op de jurk, de stof op de gelegenheid.</span></p>
+      <div class="occasions"><span data-fr>Mariage</span><span data-nl>Huwelijk</span><span data-fr>Fiançailles</span><span data-nl>Verloving</span><span data-fr>Henné</span><span data-nl>Henna-avond</span><span>Gala</span><span data-fr>Remise de diplôme</span><span data-nl>Proclamatie</span></div>
+      <a class="btn solid" href="#rdv" data-pick="duo"><span data-fr>Réserver un essayage à deux</span><span data-nl>Boek een duo-pasbeurt</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWROOM -->
+<section class="showroom" id="showroom">
+  <div class="wrap sr-grid">
+    <div class="sr-photos reveal">
+      <img src="img/ig-ido-11.jpg" alt="Inauguration du showroom" loading="lazy">
+      <img src="img/ig-do-09.jpg" alt="Robe de soirée noire au showroom DO" loading="lazy">
+    </div>
+    <div class="sr-copy reveal">
+      <span class="eyebrow">Showroom · Laeken</span>
+      <h2><span data-fr>Deux maisons,<br>une seule adresse.</span><span data-nl>Twee huizen,<br>één adres.</span></h2>
+      <p class="lead"><span data-fr>IDO Wear Couture habille les messieurs, DO Evening Couture habille les dames. Au 43 rue Marie-Christine, vous essayez, on ajuste, et vous repartez prêts pour le grand jour.</span><span data-nl>IDO Wear Couture kleedt de heren, DO Evening Couture de dames. In de Marie-Christinestraat 43 pas je, wij werken af, en je vertrekt klaar voor de grote dag.</span></p>
+      <p class="quote"><span data-fr>« Un univers d’élégance et de raffinement. »</span><span data-nl>“Een wereld van elegantie en verfijning.”</span></p>
+      <div class="couple">
+        <span class="eyebrow"><span data-fr>Un couple, deux maisons</span><span data-nl>Eén koppel, twee huizen</span></span>
+        <p><span data-fr>Derrière IDO et DO, il y a un couple : <b>İbrahim</b> habille les messieurs, <b>Derya</b> habille les dames. Pour votre mariage, vos fiançailles ou votre soirée, ils vous reçoivent ensemble et accordent vos deux tenues, comme ils le feraient pour eux-mêmes.</span><span data-nl>Achter IDO en DO staat een koppel: <b>İbrahim</b> kleedt de heren, <b>Derya</b> de dames. Voor jullie huwelijk, verloving of feest ontvangen ze jullie samen en stemmen ze jullie twee outfits op elkaar af, zoals ze dat voor zichzelf zouden doen.</span></p>
+        <a class="btn" href="#rdv" data-pick="duo"><span data-fr>Venir à deux</span><span data-nl>Samen langskomen</span> →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book" id="rdv">
+  <div class="wrap book-grid">
+    <div class="reveal">
+      <span class="eyebrow"><span data-fr>Rendez-vous</span><span data-nl>Afspraak</span></span>
+      <h2><span data-fr>Réservez votre essayage.</span><span data-nl>Boek je pasbeurt.</span></h2>
+      <p class="lead" style="margin-top:14px"><span data-fr>Choisissez un moment : la boutique vous confirme par WhatsApp. Pas d’attente, et le temps qu’il faut pour bien choisir.</span><span data-nl>Kies een moment, de winkel bevestigt via WhatsApp. Geen wachten, en alle tijd om goed te kiezen.</span></p>
+      <ol class="steps">
+        <li><b>1</b><div><h4><span data-fr>Choisissez</span><span data-nl>Kies</span></h4><p><span data-fr>Costume, robe ou les deux.</span><span data-nl>Kostuum, jurk of allebei.</span></p></div></li>
+        <li><b>2</b><div><h4><span data-fr>Réservez</span><span data-nl>Reserveer</span></h4><p><span data-fr>Un jour et une heure qui vous conviennent.</span><span data-nl>Een dag en uur dat jou past.</span></p></div></li>
+        <li><b>3</b><div><h4><span data-fr>Essayez</span><span data-nl>Pas</span></h4><p><span data-fr>On vous attend, la sélection est prête.</span><span data-nl>We verwachten je, de selectie staat klaar.</span></p></div></li>
+      </ol>
+    </div>
+
+    <form class="card reveal" id="bookForm" novalidate>
+      <div class="field"><label><span data-fr>Pour</span><span data-nl>Voor</span></label>
+        <div class="seg">
+          <label><input type="radio" name="pour" value="homme" checked><span><span data-fr>Costume</span><span data-nl>Kostuum</span></span></label>
+          <label><input type="radio" name="pour" value="femme"><span><span data-fr>Robe</span><span data-nl>Jurk</span></span></label>
+          <label><input type="radio" name="pour" value="duo"><span><span data-fr>Les deux</span><span data-nl>Allebei</span></span></label>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="occ"><span data-fr>Occasion</span><span data-nl>Gelegenheid</span></label>
+          <select id="occ">
+            <option value="Mariage / Huwelijk">Mariage · Huwelijk</option>
+            <option value="Fiançailles / Verloving">Fiançailles · Verloving</option>
+            <option value="Henné / Henna">Henné · Henna</option>
+            <option value="Gala / Soirée">Gala · Soirée</option>
+            <option value="Autre / Andere">Autre · Andere</option>
+          </select></div>
+        <div class="field"><label for="date"><span data-fr>Date</span><span data-nl>Datum</span></label><input type="date" id="date" required></div>
+      </div>
+      <div class="field"><label><span data-fr>Heure</span><span data-nl>Uur</span></label><div class="slots" id="slots"></div></div>
+      <div class="row2">
+        <div class="field"><label for="name"><span data-fr>Nom</span><span data-nl>Naam</span></label><input id="name" autocomplete="name" required></div>
+        <div class="field"><label for="tel"><span data-fr>Téléphone</span><span data-nl>Telefoon</span></label><input id="tel" type="tel" autocomplete="tel" placeholder="+32 4.." required></div>
+      </div>
+      <div class="field"><label for="msg"><span data-fr>Message (taille, modèle…)</span><span data-nl>Bericht (maat, model…)</span></label><textarea id="msg" rows="3"></textarea></div>
+      <p class="form-err" id="err"><span data-fr>Merci de remplir la date, l’heure, votre nom et votre téléphone.</span><span data-nl>Vul datum, uur, naam en telefoon in.</span></p>
+      <button class="btn solid" type="submit" style="justify-content:center"><span data-fr>Envoyer via WhatsApp</span><span data-nl>Verstuur via WhatsApp</span></button>
+      <p class="form-note"><span data-fr>Démo : les créneaux et les horaires sont à confirmer avec la boutique.</span><span data-nl>Demo: tijdsloten en openingsuren nog te bevestigen met de winkel.</span></p>
+      <div class="form-ok" id="ok"><span data-fr>Votre demande est prête. La boutique vous confirme le rendez-vous.</span><span data-nl>Je aanvraag staat klaar. De winkel bevestigt je afspraak.</span><br><a id="waLink" class="btn solid" style="margin-top:10px" href="#" target="_blank" rel="noopener"><span data-fr>Ouvrir WhatsApp →</span><span data-nl>Open WhatsApp →</span></a></div>
+    </form>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visite">
+  <div class="visit-grid">
+    <div class="visit-copy reveal">
+      <span class="eyebrow"><span data-fr>Nous trouver</span><span data-nl>Vind ons</span></span>
+      <h2>Rue Marie-Christine 43<br>1020 Laeken</h2>
+      <div class="contact-list">
+        <div class="two">
+          <div>
+            <h4>IDO Wear Couture</h4>
+            <p>İbrahim Kaan Şahin</p>
+            <a href="tel:+32483366147">+32 483 36 61 47</a>
+            <a href="mailto:idowear@outlook.com">idowear@outlook.com</a>
+            <a href="https://www.instagram.com/idowearcouture/" target="_blank" rel="noopener">@idowearcouture</a>
+          </div>
+          <div>
+            <h4>DO Evening Couture</h4>
+            <p>Derya Özçelik</p>
+            <a href="tel:+32492098365">+32 492 09 83 65</a>
+            <a href="mailto:deryaozcelik19@outlook.com">deryaozcelik19@outlook.com</a>
+            <a href="https://www.instagram.com/do_eveningcouture/" target="_blank" rel="noopener">@do_eveningcouture</a>
+          </div>
+        </div>
+        <div class="hours"><span data-fr>Heures d’ouverture : à compléter · Essayage aussi sur rendez-vous</span><span data-nl>Openingsuren: aan te vullen · Passen ook op afspraak</span></div>
+        <a class="btn" style="justify-self:start;color:#efe6d8;margin-top:4px" href="https://www.google.com/maps/search/?api=1&query=Rue+Marie-Christine+43+1020+Bruxelles" target="_blank" rel="noopener"><span data-fr>Itinéraire</span><span data-nl>Route</span> →</a>
+      </div>
+    </div>
+    <div class="map"><div class="pin"><div><b>IDO &amp; DO</b>Rue Marie-Christine 43 · 1020</div></div><iframe title="Carte" loading="lazy" src="https://www.google.com/maps?q=Rue+Marie-Christine+43,+1020+Bruxelles&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 IDO Wear Couture · DO Evening Couture · Laeken, Bruxelles</span>
+    <div class="socials">
+      <a href="https://www.instagram.com/idowearcouture/" target="_blank" rel="noopener" aria-label="Instagram IDO"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+      <a href="https://www.instagram.com/do_eveningcouture/" target="_blank" rel="noopener" aria-label="Instagram DO"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2A3.2 3.2 0 1 1 12 8.8a3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></svg></a>
+      <a href="https://www.tiktok.com/@idowearcouture" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a8 8 0 0 0 4.6 1.5V6.8a4.6 4.6 0 0 1-4.6-4.8z"/></svg></a>
+    </div>
+    <span><span data-fr>Site réalisé par</span><span data-nl>Website door</span> <a href="https://thalonmarketing.be" target="_blank" rel="noopener" style="margin:0">Thalon Marketing</a></span>
+  </div>
+</footer>
+
+<nav class="mbar"><a href="tel:+32483366147"><span data-fr>Appeler</span><span data-nl>Bellen</span></a><a href="#rdv"><span data-fr>Rendez-vous</span><span data-nl>Afspraak</span></a></nav>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  function T(fr,nl){return root.lang==='nl'?nl:fr}
+  var OCC=[['Mariage','Huwelijk','Wedding'],['Fiançailles','Verloving','Engagement'],['Henné','Henna-avond','Henna night'],['Gala · Soirée','Gala · Feest','Gala · Party'],['Autre','Andere','Other']];
+  function setOcc(){var o=document.querySelectorAll('#occ option');o.forEach(function(op,i){op.text=T.apply(null,OCC[i])})}
+  function setLang(l){root.lang=l;setOcc();document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.set===l)});try{localStorage.setItem('idodo-lang',l)}catch(e){}}
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
+  try{var s=localStorage.getItem('idodo-lang');if(s==='fr'||s==='nl')setLang(s)}catch(e){}
+  setOcc();
+
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){var o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+  menu.addEventListener('click',function(e){if(e.target.closest('a')){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
+
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+
+  // booking
+  var form=document.getElementById('bookForm'),date=document.getElementById('date'),slotsEl=document.getElementById('slots'),msg=document.getElementById('msg');
+  var t=new Date();t.setDate(t.getDate()+1);date.min=t.toISOString().slice(0,10);date.value=date.min;
+  var chosen=null;
+  ['10:00','11:00','12:00','14:00','15:00','16:00','17:00','18:00'].forEach(function(h){var b=document.createElement('button');b.type='button';b.textContent=h;b.addEventListener('click',function(){slotsEl.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');chosen=h});slotsEl.appendChild(b)});
+  document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){var r=form.querySelector('input[name=pour][value="'+a.dataset.pick+'"]');if(r)r.checked=true;if(a.dataset.dress){msg.value=T('Je souhaite essayer la robe ','Ik wil de jurk passen: ','I would like to try on the dress ')+a.dataset.dress.toUpperCase()+'. '}})});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim(),tel=document.getElementById('tel').value.trim(),err=document.getElementById('err');
+    if(!date.value||!chosen||!name||!tel){err.classList.add('show');return}
+    err.classList.remove('show');
+    var pour=form.querySelector('input[name=pour]:checked').value;
+    var num=pour==='femme'?'32492098365':'32483366147';
+    var label={homme:T('costume','kostuum','suit'),femme:T('robe','jurk','dress'),duo:T('costume + robe (duo)','kostuum + jurk (duo)','suit + dress (couple)')}[pour];
+    var occ=document.getElementById('occ');
+    var txt=T('Bonjour, je souhaite réserver un essayage.','Hallo, ik wil graag een pasbeurt boeken.','Hello, I would like to book a fitting.')+'\n'+T('Pour : ','Voor: ','For: ')+label+'\n'+T('Occasion : ','Gelegenheid: ','Occasion: ')+occ.options[occ.selectedIndex].text+'\n'+T('Date : ','Datum: ','Date: ')+date.value+' · '+chosen+'\n'+T('Nom : ','Naam: ','Name: ')+name+' · '+tel+(msg.value.trim()?'\n'+msg.value.trim():'');
+    var u='https://wa.me/'+num+'?text='+encodeURIComponent(txt);
+    document.getElementById('waLink').href=u;
+    document.getElementById('ok').classList.add('show');
+    try{window.open(u,'_blank','noopener')}catch(x){}
+  });
+})();
+</script>
+</body>
+</html>
